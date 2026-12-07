@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.buildozer/
+bin/
+*.apk
+*.aab
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
